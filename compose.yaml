@@ -1,0 +1,25 @@
+# Local Postgres 17 with pgvector.   Start: docker compose up -d   Stop: docker compose down
+# Data lives in the named volume `pgdata`; `docker compose down -v` deletes it.
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg17
+    container_name: bns-rag-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-bns}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bns}
+      POSTGRES_DB: ${POSTGRES_DB:-bns_rag}
+    ports:
+      - "${PG_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Runs once, only when the volume is empty (first start).
+      - ./sql/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  pgdata:

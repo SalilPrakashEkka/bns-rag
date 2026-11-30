@@ -1,0 +1,39 @@
+[project]
+name = "bns-rag"
+version = "0.2.0"
+description = "Ask India's new criminal laws (BNS, BNSS, BSA) and get answers that cite the exact section."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pymupdf>=1.26",                   # PDF text extraction
+    "psycopg[binary,pool]>=3.2",       # Postgres driver + psycopg_pool
+    "pgvector>=0.4",                   # vector type adapter for psycopg
+    "pydantic-settings>=2.6",          # typed settings from env / .env
+    "openai>=1.60",                    # NVIDIA's endpoints are OpenAI-compatible
+    "httpx>=0.28",                     # reranker calls (one reusable client)
+    "tenacity>=9.0",                   # retries with backoff on API calls
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "streamlit>=1.40",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["db: needs the Postgres container running (docker compose up -d)"]

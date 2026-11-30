@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# generated data (rebuildable from data/raw)
+data/processed/
+eval/results/
+
+.DS_Store
