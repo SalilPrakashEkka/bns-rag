@@ -1,0 +1,50 @@
+# Lint and test on every push and pull request.
+# Tests run against the same pgvector image as compose.yaml, as a service container.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    services:
+      db:
+        image: pgvector/pgvector:0.8.0-pg17
+        env:
+          POSTGRES_USER: bns
+          POSTGRES_PASSWORD: bns
+          POSTGRES_DB: bns_rag
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U bns -d bns_rag"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+
+    env:
+      DATABASE_URL: postgresql://bns:bns@localhost:5432/bns_rag
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: uv sync --locked
+
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      # Service containers can't mount sql/init, so apply it here.
+      - name: Init database
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/init/001_extensions.sql
+
+      - name: Test
+        run: uv run pytest -v

@@ -8,11 +8,13 @@ NVIDIA Nemotron models via build.nvidia.com, FastAPI, Streamlit.
 ## Run locally
 
 ```bash
-cp .env.example .env          # then add your NVIDIA_API_KEY
-docker compose up -d          # Postgres 17 + pgvector on localhost:5432
-uv sync                       # create .venv and install everything
-uv run pytest                 # DB tests run when the container is up
+make setup    # uv sync + create .env (then add your NVIDIA_API_KEY)
+make up       # Postgres 17 + pgvector on localhost:5432
+make test     # lint with `make lint`; all commands: `make help`
 ```
+
+CI (`.github/workflows/ci.yml`) runs lint and the tests against the same pgvector
+image on every push and pull request.
 
 ## Layout
 
