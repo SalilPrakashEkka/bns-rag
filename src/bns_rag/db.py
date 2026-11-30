@@ -13,28 +13,36 @@ The pool opens lazily on first use. Long-running apps should call `open_pool()`
 at startup and `close_pool()` at shutdown (e.g. in a FastAPI lifespan).
 """
 
+import logging
 import threading
 from collections.abc import Iterator
 from contextlib import contextmanager
 
 import psycopg
 from pgvector.psycopg import register_vector
+from psycopg.pq import TransactionStatus
 from psycopg.rows import dict_row
 from psycopg_pool import ConnectionPool
 
 from bns_rag.config import settings
 
+log = logging.getLogger("bns_rag.db")
+INERROR = TransactionStatus.INERROR
 _pool: ConnectionPool | None = None
 _lock = threading.Lock()
 
 
 def _configure(conn: psycopg.Connection) -> None:
     """Runs once per new physical connection, not per checkout."""
-    # Teaches psycopg the `vector` type, so embeddings go in and come out as numpy arrays.
-    # Needs the extension to exist already (sql/init creates it); this never creates it.
-    register_vector(conn)
+    # Teaches psycopg the vector/halfvec types. Needs the extension to exist; this
+    # never creates it (sql/init and migration 001 do). On a bare database we skip
+    # it so the migration runner can still connect; migrate() then resets the pool.
+    try:
+        register_vector(conn)
+    except psycopg.ProgrammingError:
+        log.warning("pgvector extension not installed yet; run `make migrate`")
     # register_vector ran a query, which opened a transaction; the pool needs it closed.
-    conn.commit()
+    conn.rollback() if conn.info.transaction_status == INERROR else conn.commit()
 
 
 def _build_pool() -> ConnectionPool:

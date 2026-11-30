@@ -13,3 +13,6 @@ data/processed/
 eval/results/
 
 .DS_Store
+
+# local tool config
+.claude/

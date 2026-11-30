@@ -1,0 +1,122 @@
+{"split": "dev", "type": "direct", "question": "What is the punishment for murder?", "expected": ["BNS 103"]}
+{"split": "dev", "type": "direct", "question": "What is the definition of murder?", "expected": ["BNS 101"]}
+{"split": "dev", "type": "direct", "question": "What is culpable homicide?", "expected": ["BNS 100"]}
+{"split": "dev", "type": "direct", "question": "What is the punishment for dowry death?", "expected": ["BNS 80"]}
+{"split": "test", "type": "direct", "question": "What is stalking?", "expected": ["BNS 78"]}
+{"split": "test", "type": "direct", "question": "What is the punishment for abetment of suicide?", "expected": ["BNS 108"]}
+{"split": "dev", "type": "direct", "question": "What is organised crime under BNS?", "expected": ["BNS 111"]}
+{"split": "dev", "type": "direct", "question": "What counts as a terrorist act?", "expected": ["BNS 113"]}
+{"split": "dev", "type": "direct", "question": "What is the offence of snatching?", "expected": ["BNS 304"]}
+{"split": "dev", "type": "direct", "question": "What is the punishment for gang rape?", "expected": ["BNS 70"]}
+{"split": "test", "type": "direct", "question": "What is criminal breach of trust?", "expected": ["BNS 316"]}
+{"split": "test", "type": "direct", "question": "What is defamation?", "expected": ["BNS 356"]}
+{"split": "dev", "type": "direct", "question": "What is criminal conspiracy?", "expected": ["BNS 61"]}
+{"split": "test", "type": "direct", "question": "What is the punishment for attempt to murder?", "expected": ["BNS 109"]}
+{"split": "test", "type": "direct", "question": "When can police arrest without a warrant?", "expected": ["BNSS 35"]}
+{"split": "test", "type": "direct", "question": "Can a person get anticipatory bail?", "expected": ["BNSS 482"]}
+{"split": "dev", "type": "direct", "question": "What is plea bargaining and how do you apply for it?", "expected": ["BNSS 290"]}
+{"split": "dev", "type": "direct", "question": "What is the witness protection scheme?", "expected": ["BNSS 398"]}
+{"split": "test", "type": "direct", "question": "Who can claim maintenance from a husband or children?", "expected": ["BNSS 144"]}
+{"split": "test", "type": "direct", "question": "Are electronic records admissible as evidence?", "expected": ["BSA 63"]}
+{"split": "dev", "type": "direct", "question": "Is a confession made to a police officer valid?", "expected": ["BSA 23"]}
+{"split": "dev", "type": "direct", "question": "On whom does the burden of proof lie?", "expected": ["BSA 105"]}
+{"split": "test", "type": "direct", "question": "What is primary evidence?", "expected": ["BSA 57"]}
+{"split": "dev", "type": "direct", "question": "When is the opinion of an expert relevant?", "expected": ["BSA 39"]}
+{"split": "dev", "type": "plain", "question": "What happens if someone kills a person by rash driving?", "expected": ["BNS 106", "BNS 281"]}
+{"split": "test", "type": "plain", "question": "Someone keeps following a woman and messaging her online even after she said no. Which law applies?", "expected": ["BNS 78"]}
+{"split": "test", "type": "plain", "question": "A husband and his family harass a wife for money. What offence is this?", "expected": ["BNS 85", "BNS 86"]}
+{"split": "dev", "type": "plain", "question": "Someone grabbed my phone from my hand on the street and ran. What offence is that?", "expected": ["BNS 304"]}
+{"split": "dev", "type": "plain", "question": "A man promised to marry a woman just to sleep with her and then left. Is that a crime?", "expected": ["BNS 69"]}
+{"split": "dev", "type": "plain", "question": "Somebody threw acid on a person's face. What is the punishment?", "expected": ["BNS 124"]}
+{"split": "test", "type": "plain", "question": "What if a small child below seven years does something wrong, is it a crime?", "expected": ["BNS 20"]}
+{"split": "dev", "type": "plain", "question": "Can I use force to protect myself if someone attacks me?", "expected": ["BNS 34", "BNS 35"]}
+{"split": "dev", "type": "plain", "question": "A group of five people attacked and killed a man because of his caste. What is the punishment?", "expected": ["BNS 103"]}
+{"split": "dev", "type": "plain", "question": "Someone tricked me into transferring money by pretending to be a bank officer.", "expected": ["BNS 318", "BNS 319"]}
+{"split": "dev", "type": "plain", "question": "How long can police keep me locked up before taking me to a magistrate?", "expected": ["BNSS 58"]}
+{"split": "dev", "type": "plain", "question": "Do the police have to tell me why I am being arrested?", "expected": ["BNSS 47"]}
+{"split": "test", "type": "plain", "question": "Can I call a lawyer while the police are questioning me?", "expected": ["BNSS 38"]}
+{"split": "test", "type": "plain", "question": "How do I report a crime to the police?", "expected": ["BNSS 173"]}
+{"split": "test", "type": "plain", "question": "Can WhatsApp chats be used as proof in court?", "expected": ["BSA 63", "BSA 61"]}
+{"split": "dev", "type": "plain", "question": "Who has to prove the facts in a criminal case?", "expected": ["BSA 104", "BSA 105"]}
+{"split": "dev", "type": "plain", "question": "Can the police record a search on video?", "expected": ["BNSS 105"]}
+{"split": "dev", "type": "old_law", "question": "What replaced IPC 302?", "expected": ["BNS 103"]}
+{"split": "test", "type": "old_law", "question": "What is the new section for IPC 420?", "expected": ["BNS 318"]}
+{"split": "test", "type": "old_law", "question": "IPC 498A in BNS", "expected": ["BNS 85"]}
+{"split": "test", "type": "old_law", "question": "What happened to sedition, IPC 124A?", "expected": ["BNS 152"]}
+{"split": "dev", "type": "old_law", "question": "IPC 304B dowry death new section", "expected": ["BNS 80"]}
+{"split": "dev", "type": "old_law", "question": "What is the BNSS section for CrPC 438?", "expected": ["BNSS 482"]}
+{"split": "test", "type": "old_law", "question": "Which section replaced CrPC 154 for FIR?", "expected": ["BNSS 173"]}
+{"split": "test", "type": "old_law", "question": "What is section 65B of the Evidence Act now?", "expected": ["BSA 63"]}
+{"split": "test", "type": "old_law", "question": "CrPC 125 maintenance new law", "expected": ["BNSS 144"]}
+{"split": "dev", "type": "named", "question": "Explain BNS section 103", "expected": ["BNS 103"]}
+{"split": "dev", "type": "named", "question": "What does section 173 of BNSS say?", "expected": ["BNSS 173"]}
+{"split": "test", "type": "named", "question": "BSA 63", "expected": ["BSA 63"]}
+{"split": "test", "type": "out_of_scope", "question": "How do I file an income tax return?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "What is the GST rate on restaurant food?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "How do I apply for a passport?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "What is the best mutual fund to invest in?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "How do I register a private limited company?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "What is the speed of light?", "expected": []}
+{"split": "test", "type": "plain", "question": "My neighbour took my bicycle from outside my house without asking. What crime is that?", "expected": ["BNS 303", "BNS 305"]}
+{"split": "dev", "type": "plain", "question": "Someone threatened to post my private photos online unless I paid them money.", "expected": ["BNS 308", "BNS 351"]}
+{"split": "dev", "type": "plain", "question": "A gang of six armed men robbed a house together. What offence is that?", "expected": ["BNS 310"]}
+{"split": "test", "type": "direct", "question": "What is robbery?", "expected": ["BNS 309"]}
+{"split": "test", "type": "plain", "question": "A stranger took a child away from her parents without their consent.", "expected": ["BNS 137"]}
+{"split": "test", "type": "direct", "question": "What counts as grievous hurt?", "expected": ["BNS 116"]}
+{"split": "test", "type": "plain", "question": "A man secretly filmed a woman while she was changing clothes.", "expected": ["BNS 77"]}
+{"split": "dev", "type": "plain", "question": "A colleague keeps making sexual remarks to a woman at work. Is that a crime?", "expected": ["BNS 75"]}
+{"split": "test", "type": "plain", "question": "Someone locked me in a room and would not let me leave.", "expected": ["BNS 127"]}
+{"split": "test", "type": "plain", "question": "A person threatened to kill me if I complained to the police.", "expected": ["BNS 351"]}
+{"split": "test", "type": "plain", "question": "Someone forged my signature on a property document.", "expected": ["BNS 336", "BNS 335", "BNS 338", "BNS 340"]}
+{"split": "dev", "type": "plain", "question": "Somebody scratched and damaged my car on purpose.", "expected": ["BNS 324"]}
+{"split": "dev", "type": "plain", "question": "A thief broke into my house at night.", "expected": ["BNS 329", "BNS 330", "BNS 331"]}
+{"split": "test", "type": "plain", "question": "A witness lied under oath in court. What is the punishment?", "expected": ["BNS 227", "BNS 229"]}
+{"split": "test", "type": "plain", "question": "A parent left their baby alone on the street and walked away.", "expected": ["BNS 93"]}
+{"split": "dev", "type": "plain", "question": "Is it a crime to marry again while my first wife is still alive?", "expected": ["BNS 82"]}
+{"split": "dev", "type": "plain", "question": "Is it an offence to buy a phone you know was stolen?", "expected": ["BNS 317"]}
+{"split": "test", "type": "direct", "question": "What is rioting?", "expected": ["BNS 191"]}
+{"split": "dev", "type": "direct", "question": "When does a group of people become an unlawful assembly?", "expected": ["BNS 189"]}
+{"split": "test", "type": "plain", "question": "Is a person who was made drunk against their will responsible for a crime?", "expected": ["BNS 23", "BNS 24"]}
+{"split": "test", "type": "direct", "question": "What is petty organised crime?", "expected": ["BNS 112"]}
+{"split": "dev", "type": "direct", "question": "When can bail be granted for a non-bailable offence?", "expected": ["BNSS 480"]}
+{"split": "test", "type": "direct", "question": "How is a summons served on a person?", "expected": ["BNSS 64"]}
+{"split": "dev", "type": "direct", "question": "How is the medical examination of a rape victim done?", "expected": ["BNSS 184"]}
+{"split": "dev", "type": "plain", "question": "Can an accused be tried if he has run away and cannot be found?", "expected": ["BNSS 356", "BNSS 84"]}
+{"split": "dev", "type": "direct", "question": "Can a person sentenced to death file a mercy petition?", "expected": ["BNSS 472"]}
+{"split": "dev", "type": "plain", "question": "What happens to the property of a person who is hiding to avoid arrest?", "expected": ["BNSS 85", "BNSS 86"]}
+{"split": "dev", "type": "direct", "question": "What must the police report contain when the investigation is complete?", "expected": ["BNSS 193"]}
+{"split": "dev", "type": "direct", "question": "Can the police question witnesses during an investigation?", "expected": ["BNSS 180"]}
+{"split": "test", "type": "direct", "question": "Who can record a confession, and how?", "expected": ["BNSS 183"]}
+{"split": "dev", "type": "direct", "question": "Can the police search a person they have arrested?", "expected": ["BNSS 49"]}
+{"split": "dev", "type": "plain", "question": "Does the time I already spent in jail count towards my sentence?", "expected": ["BNSS 468", "BNSS 297"]}
+{"split": "dev", "type": "direct", "question": "Is there a compensation scheme for victims of crime?", "expected": ["BNSS 396"]}
+{"split": "dev", "type": "direct", "question": "How long can the police hold an accused if the investigation is not finished in 24 hours?", "expected": ["BNSS 187"]}
+{"split": "dev", "type": "direct", "question": "What is an admission in the law of evidence?", "expected": ["BSA 15"]}
+{"split": "dev", "type": "direct", "question": "What is estoppel?", "expected": ["BSA 121"]}
+{"split": "dev", "type": "direct", "question": "Can someone be convicted on the evidence of an accomplice?", "expected": ["BSA 138"]}
+{"split": "dev", "type": "direct", "question": "When does the court presume a dowry death?", "expected": ["BSA 118"]}
+{"split": "dev", "type": "plain", "question": "Can a husband be forced to tell the court what his wife told him privately?", "expected": ["BSA 128"]}
+{"split": "test", "type": "plain", "question": "Can a lawyer be made to reveal what a client told them?", "expected": ["BSA 132"]}
+{"split": "test", "type": "direct", "question": "When can a lawyer ask leading questions?", "expected": ["BSA 146"]}
+{"split": "test", "type": "direct", "question": "When can secondary evidence of a document be given?", "expected": ["BSA 60", "BSA 58"]}
+{"split": "dev", "type": "direct", "question": "Is the accused's bad character relevant in a criminal case?", "expected": ["BSA 49", "BSA 47"]}
+{"split": "dev", "type": "plain", "question": "Can the last words of a dying person be used as evidence?", "expected": ["BSA 26"]}
+{"split": "dev", "type": "old_law", "question": "IPC 379 theft punishment new section", "expected": ["BNS 303"]}
+{"split": "dev", "type": "old_law", "question": "What is IPC 506 criminal intimidation called in the new law?", "expected": ["BNS 351"]}
+{"split": "dev", "type": "old_law", "question": "IPC 376 rape punishment under BNS", "expected": ["BNS 64"]}
+{"split": "dev", "type": "old_law", "question": "Which BNSS section replaced CrPC 41?", "expected": ["BNSS 35"]}
+{"split": "dev", "type": "old_law", "question": "What replaced section 32 of the Evidence Act?", "expected": ["BSA 26"]}
+{"split": "dev", "type": "out_of_scope", "question": "How do I get a divorce by mutual consent?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "What is the fine for riding a bike without a helmet?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "How do I file an RTI application?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "Do I need to register a rent agreement?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "What is the minimum wage in Karnataka?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "How do I apply for a US tourist visa?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "How do I make paneer at home?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "Who won the 2011 cricket World Cup?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "How do I sort a list in Python?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "How do I change my address in Aadhaar?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "How do I complain to a consumer court about a defective phone?", "expected": []}
+{"split": "test", "type": "out_of_scope", "question": "How is property tax calculated in Bengaluru?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "How can I withdraw my PF balance?", "expected": []}
+{"split": "dev", "type": "out_of_scope", "question": "What is the process to adopt a child in India?", "expected": []}

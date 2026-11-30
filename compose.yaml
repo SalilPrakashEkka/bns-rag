@@ -1,4 +1,6 @@
-# Local Postgres 17 with pgvector.   Start: docker compose up -d   Stop: docker compose down
+# Local stack.
+#   docker compose up -d                       Postgres 17 + pgvector only (for development)
+#   docker compose --profile app up -d --build Postgres + API (:8030) + UI (:8501)
 # Data lives in the named volume `pgdata`; `docker compose down -v` deletes it.
 services:
   db:
@@ -19,6 +21,39 @@ services:
       interval: 5s
       timeout: 3s
       retries: 10
+    restart: unless-stopped
+
+  api:
+    profiles: [app]
+    build: .
+    container_name: bns-rag-api
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-bns}:${POSTGRES_PASSWORD:-bns}@db:5432/${POSTGRES_DB:-bns_rag}
+    ports:
+      - "8030:8030"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  ui:
+    profiles: [app]
+    build: .
+    container_name: bns-rag-ui
+    command: ["streamlit", "run", "app/streamlit_app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    env_file: .env
+    environment:
+      API_URL: http://api:8030
+    ports:
+      - "8501:8501"
+    healthcheck:  # the image's default checks the API port; Streamlit has its own
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 15s
+      timeout: 3s
+    depends_on:
+      api:
+        condition: service_healthy
     restart: unless-stopped
 
 volumes:

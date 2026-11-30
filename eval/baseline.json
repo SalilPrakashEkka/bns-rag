@@ -1,0 +1,5 @@
+{
+  "_note": "CI fails if hybrid+rerank on the test split drops below these. Measured 2026-11-30: hit@5 1.000, MRR 0.976. Set a little lower so API noise doesn't flake the build.",
+  "hit@5": 0.95,
+  "mrr": 0.93
+}
