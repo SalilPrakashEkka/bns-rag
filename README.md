@@ -123,7 +123,7 @@ data/reference/    old → new section mapping
 ## Known limitations
 
 - The BNSS schedules (bailable/cognizable tables) are not parsed yet.
-- 48 old-to-new mappings; questions about other IPC/CrPC numbers fall back to search.
+- 47 old-to-new mappings; questions about other IPC/CrPC numbers fall back to search.
 - The golden set (122 questions) was written by the builder; real user phrasing will differ.
 - Free NVIDIA endpoints log requests (fine for public law text); a real product would
   self-host the models.
