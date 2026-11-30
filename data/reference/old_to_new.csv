@@ -1,0 +1,48 @@
+old_law,old_section,new_law,new_section,subject,check_word
+IPC,34,BNS,3,acts done by several persons in furtherance of common intention,general explanations
+IPC,120B,BNS,61,criminal conspiracy,criminal conspiracy
+IPC,124A,BNS,152,acts endangering sovereignty (replaces sedition),sovereignty
+IPC,141,BNS,189,unlawful assembly,unlawful assembly
+IPC,147,BNS,191,rioting,rioting
+IPC,279,BNS,281,rash driving on a public way,rash driving
+IPC,299,BNS,100,culpable homicide,culpable homicide
+IPC,300,BNS,101,murder,murder
+IPC,302,BNS,103,punishment for murder,punishment for murder
+IPC,304,BNS,105,culpable homicide not amounting to murder,culpable homicide
+IPC,304A,BNS,106,causing death by negligence,negligence
+IPC,304B,BNS,80,dowry death,dowry death
+IPC,306,BNS,108,abetment of suicide,suicide
+IPC,307,BNS,109,attempt to murder,attempt to murder
+IPC,323,BNS,115,voluntarily causing hurt,hurt
+IPC,354,BNS,74,assault on woman with intent to outrage her modesty,modesty
+IPC,354D,BNS,78,stalking,stalking
+IPC,363,BNS,137,kidnapping,kidnapping
+IPC,375,BNS,63,rape,rape
+IPC,376,BNS,64,punishment for rape,rape
+IPC,378,BNS,303,theft,theft
+IPC,383,BNS,308,extortion,extortion
+IPC,390,BNS,309,robbery,robbery
+IPC,391,BNS,310,dacoity,dacoity
+IPC,405,BNS,316,criminal breach of trust,breach of trust
+IPC,415,BNS,318,cheating,cheating
+IPC,420,BNS,318,cheating and dishonestly inducing delivery of property,cheating
+IPC,498A,BNS,85,cruelty by husband or his relatives,cruelty
+IPC,499,BNS,356,defamation,defamation
+IPC,503,BNS,351,criminal intimidation,criminal intimidation
+IPC,509,BNS,79,insulting the modesty of a woman,modesty
+IPC,511,BNS,62,attempting to commit offences,attempt
+CrPC,41,BNSS,35,arrest without warrant,arrest
+CrPC,125,BNSS,144,maintenance of wives children and parents,maintenance
+CrPC,144,BNSS,163,urgent orders in cases of nuisance or apprehended danger,nuisance
+CrPC,154,BNSS,173,first information report (FIR),information in cognizable cases
+CrPC,161,BNSS,180,examination of witnesses by police,examination of witnesses
+CrPC,164,BNSS,183,recording of confessions and statements,confessions
+CrPC,167,BNSS,187,procedure when investigation cannot be completed in 24 hours,twenty-four hours
+CrPC,173,BNSS,193,police report on completion of investigation,completion of investigation
+CrPC,437,BNSS,480,bail in non-bailable offences,bail
+CrPC,438,BNSS,482,anticipatory bail,apprehending arrest
+CrPC,439,BNSS,483,special powers of High Court or Court of Session regarding bail,bail
+IEA,25,BSA,23,confession to police officer,confession
+IEA,32,BSA,26,statements of persons who cannot be called as witnesses (dying declaration),cannot be found
+IEA,45,BSA,39,opinions of experts,experts
+IEA,65B,BSA,63,admissibility of electronic records,electronic records
