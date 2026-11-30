@@ -1,5 +1,7 @@
 # BNS RAG: ask India's new criminal laws, get cited answers
 
+[![ci](https://github.com/SalilPrakashEkka/bns-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/SalilPrakashEkka/bns-rag/actions/workflows/ci.yml) ![python](https://img.shields.io/badge/python-3.12-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+
 Ask a question in plain English about India's three new criminal laws and get a short
 answer that cites the exact section, built only from the official gazette text.
 
@@ -96,7 +98,7 @@ make ui          # http://localhost:8501   (in another terminal)
 Or the whole stack in containers: `make stack`. All commands: `make help`.
 
 ```bash
-make test        # 45+ unit and DB tests (no API calls)
+make test        # 45 unit and DB tests (no API calls)
 make eval        # retrieval ablation on the dev split
 make eval-test   # held-out test split, with full answers
 ```
@@ -128,3 +130,7 @@ data/reference/    old → new section mapping
 - Free NVIDIA endpoints log requests (fine for public law text); a real product would
   self-host the models.
 - Legal information, not legal advice.
+
+Built with AI assistance (Claude Code); design, tuning and evaluation are documented above.
+
+Licensed under [MIT](LICENSE).
